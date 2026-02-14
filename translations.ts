@@ -1,0 +1,247 @@
+
+export const translations = {
+  en: {
+    brand: "Kaza meza",
+    slogan: "Travel & Tourism",
+    nav: { home: "Home", services: "Services", destinations: "Destinations", contact: "Contact", login: "Login" },
+    hero: {
+      badge: "Premium Travel Agency",
+      title1: "Discover Your",
+      title2: "Perfect",
+      title3: "Journey",
+      desc: "Tailored experiences for those who demand more from their travels. Expertly curated services by Kaza meza.",
+      cta: "Plan Your Trip"
+    },
+    search: {
+      dest: "Destination",
+      destPlace: "Where to?",
+      dates: "Travel Dates",
+      datesPlace: "Add dates",
+      service: "Type of Service",
+      btn: "Search",
+      packages: "Trip Packages",
+      cars: "Car Rental",
+      limo: "Limousine Service"
+    },
+    services: {
+      title: "Our Premium Services",
+      desc: "From luxury car rentals to personalized travel itineraries, we provide everything you need.",
+      book: "Book Now",
+      from: "From",
+      carRental: {
+        title: "Luxury Car Rental",
+        desc: "Explore the city at your own pace with our premium fleet of vehicles.",
+        price: "From $45/day"
+      },
+      limoService: {
+        title: "VIP Airport Transfer",
+        desc: "Hassle-free greeting and private transfers in high-end limousine vehicles.",
+        price: "From $80/ride"
+      },
+      tripPackages: {
+        title: "Curated Tour Packages",
+        desc: "Discover breathtaking destinations with our all-inclusive tour packages.",
+        price: "From $950/pkg"
+      }
+    },
+    car: {
+      title: "Vehicle Rental",
+      subtitle: "Choose your ride for the journey",
+      days: "Rental Days",
+      driver: "Personal Driver",
+      driverDesc: "Daily professional guide",
+      insurance: "Security Deposit",
+      insuranceDesc: "Refundable security deposit of $300 required. Returned upon safe vehicle return.",
+      summary: "Order Summary",
+      total: "Total Payable",
+      apply: "Apply",
+      promo: "Promo Code",
+      dailyRate: "Daily Rate",
+      confirm: "Book Vehicle",
+      pickupLoc: "Pickup Location",
+      dropoffLoc: "Dropoff Location",
+      pickupDate: "Pickup Date",
+      dropoffDate: "Dropoff Date",
+      pickupTime: "Pickup Time",
+      dropoffTime: "Dropoff Time",
+      ageNote: "Age Requirement: 20 - 65 years",
+      depositNote: "$300 Security Deposit (Refundable)",
+      fuelNote: "Fuel Policy: Same as pickup",
+      search: "Search Cars"
+    },
+    limo: {
+      title: "VIP Limousine Service",
+      subtitle: "Elite airport greeting & transfers",
+      bookingDetails: "Booking Confguration",
+      capacity: "Capacity",
+      features: "Exclusive Features",
+      type: "Journey Type",
+      location: "Flight Details / Location",
+      confirm: "Confirm VIP Service",
+      cancel: "Cancel for free up to 24 hours before your journey begins.",
+      arrival: "Arrival (Meet & Greet)",
+      departure: "Departure",
+      roundTrip: "Round Trip",
+      finalPrice: "Final Price",
+      from: "From",
+      to: "To",
+      selectCar: "Select Vehicle",
+      passengerDetails: "Passenger Details",
+      fullName: "Full Name",
+      email: "Email Address",
+      phone: "Phone Number",
+      flightNum: "Flight Number",
+      bags: "Number of Bags",
+      meetGreet: "Meet & Greet Delegate?",
+      companyName: "Company Name (for Signboard)",
+      passportImg: "Passport Image",
+      upload: "Upload Image",
+      next: "Next",
+      prev: "Previous",
+      step1: "Trip Details",
+      step2: "Select Vehicle",
+      step3: "Your Info"
+    },
+    packages: {
+      title: "Adventure Awaits",
+      details: "Details",
+      book: "Book Package",
+      itinerary: "Day-by-Day Itinerary",
+      total: "Total Package Price",
+      confirm: "Confirm Reservation",
+      startingFrom: "Starting from",
+      day: "Day"
+    },
+    footer: {
+      about: "Experience premium mobility and curated travel with the Middle East's leading tourism agency.",
+      nav: "Navigation",
+      contact: "Contact Info",
+      payment: "Payments",
+      rights: "All rights reserved.",
+      privacy: "Privacy Policy",
+      terms: "Terms of Use"
+    }
+  },
+  ar: {
+    brand: "كازا ميزا",
+    slogan: "للسياحة والسفر",
+    nav: { home: "الرئيسية", services: "خدماتنا", destinations: "الوجهات", contact: "تواصل معنا", login: "تسجيل الدخول" },
+    hero: {
+      badge: "وكالة سفر متميزة",
+      title1: "اكتشف",
+      title2: "رحلتك",
+      title3: "المثالية",
+      desc: "تجارب صممت خصيصاً لراحتك. خدماتنا في كازا ميزا تتميز بالجودة والاحترافية.",
+      cta: "خطط لرحلتك الآن"
+    },
+    search: {
+      dest: "الوجهة",
+      destPlace: "إلى أين تود الذهاب؟",
+      dates: "تواريخ السفر",
+      datesPlace: "أضف التواريخ",
+      service: "نوع الخدمة",
+      btn: "بحث",
+      packages: "باقات الرحلات",
+      cars: "تأجير سيارات",
+      limo: "خدمة ليموزين"
+    },
+    services: {
+      title: "خدماتنا المتميزة",
+      desc: "من تأجير السيارات الفخمة إلى الرحلات المصممة خصيصاً لك، نوفر لك كل ما تحتاجه.",
+      book: "احجز الآن",
+      from: "يبدأ من",
+      carRental: {
+        title: "تأجير سيارات فاخرة",
+        desc: "استكشف المدينة براحتك وبالسرعة التي تناسبك مع أسطول سياراتنا المميز.",
+        price: "من 45$/يوم"
+      },
+      limoService: {
+        title: "استقبال مطار VIP",
+        desc: "استقبال مريح وانتقالات خاصة في سيارات ليموزين فاخرة.",
+        price: "من 80$/رحلة"
+      },
+      tripPackages: {
+        title: "باقات رحلات مخصصة",
+        desc: "اكتشف وجهات خلابة مع باقات الرحلات الشاملة لدينا.",
+        price: "من 950$/باقة"
+      }
+    },
+    car: {
+      title: "تأجير سيارات",
+      subtitle: "اختر السيارة المناسبة لرحلتك",
+      days: "مدة الإيجار (بالأيام)",
+      driver: "سائق خاص",
+      driverDesc: "شامل رسوم السائق",
+      insurance: "مبلغ التأمين",
+      insuranceDesc: "يتم دفع تأمين 300 دولار (مستردة) عند الاستلام لضمان السيارة.",
+      summary: "ملخص الطلب",
+      total: "الإجمالي",
+      apply: "تطبيق",
+      promo: "كود الخصم",
+      dailyRate: "سعر اليوم",
+      confirm: "احجز السيارة",
+      pickupLoc: "موقع الاستلام",
+      dropoffLoc: "موقع التسليم",
+      pickupDate: "تاريخ الاستلام",
+      dropoffDate: "تاريخ التسليم",
+      pickupTime: "وقت الاستلام",
+      dropoffTime: "وقت التسليم",
+      ageNote: "العمر المسموح: 20 حتى 65 عام",
+      depositNote: "دفع مبلغ 300$ تأمين (مسترد)",
+      fuelNote: "سياسة الوقود: الاستلام مثل التسليم",
+      search: "بحث عن سيارة"
+    },
+    limo: {
+      title: "خدمة ليموزين VIP",
+      subtitle: "استقبال وتوديع من المطار بمستوى راقٍ",
+      bookingDetails: "تفاصيل الحجز",
+      capacity: "السعة",
+      features: "ميزات حصرية",
+      type: "نوع الرحلة",
+      location: "بيانات الرحلة / العنوان",
+      confirm: "تأكيد طلب الليموزين",
+      cancel: "إلغاء مجاني حتى 24 ساعة قبل موعد الرحلة.",
+      arrival: "استقبال (وصول)",
+      departure: "توديع (مغادرة)",
+      roundTrip: "ذهاب وعودة",
+      finalPrice: "السعر النهائي",
+      from: "من",
+      to: "إلى",
+      selectCar: "اختر السيارة",
+      passengerDetails: "بيانات المسافر",
+      fullName: "الاسم بالكامل",
+      email: "البريد الإلكتروني",
+      phone: "رقم الهاتف",
+      flightNum: "رقم الرحلة",
+      bags: "عدد الحقائب",
+      meetGreet: "هل ترغب في مندوب استقبال؟",
+      companyName: "اسم الشركة (للافتة)",
+      passportImg: "صورة جواز السفر",
+      upload: "رفع صورة",
+      next: "التالي",
+      prev: "السابق",
+      step1: "تفاصيل الرحلة",
+      step2: "اختر السيارة",
+      step3: "بياناتك"
+    },
+    packages: {
+      title: "مغامرات بانتظارك",
+      details: "التفاصيل",
+      book: "احجز الباقة",
+      itinerary: "برنامج الرحلة اليومي",
+      total: "سعر الباقة الإجمالي",
+      confirm: "تأكيد الحجز",
+      startingFrom: "يبدأ من",
+      day: "يوم"
+    },
+    footer: {
+      about: "عيش تجربة الرفاهية في السفر مع الوكالة السياحية الرائدة في الشرق الأوسط.",
+      nav: "روابط سريعة",
+      contact: "معلومات التواصل",
+      payment: "طرق الدفع",
+      rights: "جميع الحقوق محفوظة.",
+      privacy: "سياسة الخصوصية",
+      terms: "شروط الاستخدام"
+    }
+  }
+};
